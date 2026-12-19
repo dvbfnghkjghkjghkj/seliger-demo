@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#182b32"><meta name="description" content="Дизайн-превью трёх гостевых домов на Селигере."><title>Селигер · три дома у воды</title><link rel="stylesheet" href="site.css?v=5"><link rel="stylesheet" href="journey.css?v=5"><script src="houses-data.js?v=5" defer></script><script src="journey.js?v=5" defer></script><script src="site.js?v=5" defer></script></head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+<main id="main">
+<header class="journey-nav" id="page-header">
+  <a class="brand" href="#main" aria-label="Селигер, на главную">Селигер</a>
+  <nav aria-label="Разделы сайта">
+    <a href="#about">О нас</a><a href="#houses">Дома</a><a href="#way">Как добраться</a><a href="#booking">Заявка</a>
+  </nav>
+</header>
+<h1 class="journey-sr">Селигер · дома у озера</h1>
+<div id="chapters" aria-label="Прогулка по домам"></div>
+<noscript><img class="no-script-scene" src="media/lake.webp" alt="Деревянный дом у озера"></noscript>
+<div class="landscape" id="landscape">
+<section class="story shell editorial" id="about">
+  <article class="paper-panel photo-card"><img class="photo-base" src="media/story-water.webp" alt=""><img class="photo-alt" src="media/lake.webp" alt=""><div class="paper-content" data-arrive>
+    <p class="story-label">О месте</p>
+    <h2>Поближе к воде.<br>Подальше от шума.</h2>
+    <p>Три разных дома у озера. Представьте утро у воды, прогулку среди сосен и вечер у большого окна.</p>
+    <button class="journey-btn soft scenery-toggle" type="button" aria-pressed="false">Сменить ракурс</button>
+  </div></article>
+</section>
+<section class="collection shell" id="houses">
+  <div class="collection-heading" data-arrive><p class="story-label">Выбрать дом</p>
+  <h2>Три дома, три настроения</h2>
+  <p class="collection-note">Выберите карточку, чтобы рассмотреть дом и заглянуть внутрь.</p></div>
+  <div class="fan-layout" data-arrive>
+    <div class="fan" id="fan" aria-label="Дома в веере"></div>
+    <div class="fan-room" id="fan-room" aria-label="Фото и описание выбранного дома"></div>
+  </div>
+</section>
+<section class="arrival-guide shell editorial editorial-flip" id="way">
+  <article class="paper-panel photo-card"><img class="photo-base" src="media/story-forest.webp" alt=""><img class="photo-alt" src="media/forest.webp" alt=""><div class="paper-content" data-arrive>
+    <p class="story-label">Как добраться</p>
+    <h2>Дорога к озеру</h2>
+    <p>Озеро Селигер, Тверская область. Это демонстрационный сайт, точный адрес домов пока не указан.</p>
+    <button class="journey-btn soft scenery-toggle" type="button" aria-pressed="false">Сменить ракурс</button>
+  </div></article>
+</section>
+<section id="booking" class="booking"><div class="shell booking-inner">
+  <div class="booking-copy" data-arrive><p class="eyebrow">Бронирование</p><h2>Когда<br>к озеру?</h2><p>Выберите дом и даты, чтобы попробовать форму. Это превью: данные не отправляются, доступность не проверяется.</p></div>
+  <form data-arrive id="request" novalidate method="dialog">
+    <label for="house">Гостевой дом</label><select id="house" name="house" required><option value="">Выберите дом</option><option value="lake">Причал</option><option value="forest">Хвоя</option><option value="birch">Тишина</option></select>
+    <div class="dates"><div><label for="arrival">Заезд</label><input id="arrival" name="arrival" type="date" required></div><div><label for="departure">Выезд</label><input id="departure" name="departure" type="date" required></div></div>
+    <label for="guests">Гостей</label><select id="guests" name="guests"><option>1 гость</option><option selected>2 гостя</option><option>3 гостя</option><option>4 гостя</option><option>5 или больше</option></select>
+    <p id="form-error" class="feedback" role="alert"></p>
+    <button class="pill form-submit" type="submit">Проверить демоформу</button>
+    <p class="form-note">Тестовые данные не сохраняются и не отправляются.</p><p id="form-status" class="feedback success" role="status" tabindex="-1"></p>
+  </form>
+</div></section>
+<footer class="footer shell" data-arrive><a class="wordmark" href="#main">СЕЛИГЕР<span>ДОМА У ВОДЫ</span></a><p>Приватное дизайн-превью. Названия и фотографии демонстрационные.</p></footer>
+</div>
+</main>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6c4b04e1ac5c3e7',t:'MTc5NzY2NTI4Nw=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6c4b04e1ac5c3e7',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body></html>
