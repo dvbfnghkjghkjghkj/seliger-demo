@@ -1,0 +1,74 @@
+[
+  {
+    "file": "assets/garden-wide.webp",
+    "author": "SHOX ART",
+    "description": "Светлые корпуса, зелёный двор и пешеходная дорожка",
+    "source": "https://www.pexels.com/photo/modern-apartment-building-with-green-courtyard-31656168/",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "modification": "Локальная версия WebP, адаптивное кадрирование в интерфейсе."
+  },
+  {
+    "file": "assets/terra-wide.webp",
+    "author": "SHOX ART",
+    "description": "Улица с современными кирпичными корпусами и выступающими балконами",
+    "source": "https://www.pexels.com/photo/modern-apartment-building-with-red-brick-design-33810494/",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "modification": "Локальная версия WebP, адаптивное кадрирование в интерфейсе."
+  },
+  {
+    "file": "assets/towers-wide.webp",
+    "author": "Sharath G.",
+    "description": "Светлые башни ступенями на фоне синего неба",
+    "source": "https://www.pexels.com/photo/facade-of-a-modern-apartment-building-complex-24419854/",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "modification": "Локальная версия WebP, адаптивное кадрирование в интерфейсе."
+  },
+  {
+    "file": "assets/garden-detail.webp",
+    "author": "Mahmoud Zakariya",
+    "description": "Общий вид жилого квартала и просторного двора",
+    "source": "https://www.pexels.com/photo/modern-apartment-complex-with-lush-courtyard-35270747/",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "modification": "Локальная версия WebP, адаптивное кадрирование в интерфейсе."
+  },
+  {
+    "file": "assets/terra-detail.webp",
+    "author": "Jan van der Wolf",
+    "description": "Архитектурный фрагмент современного кирпичного жилого дома в Гааге",
+    "source": "https://www.pexels.com/photo/modern-urban-apartment-building-facade-in-den-haag-30667926/",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "modification": "Локальная версия WebP, адаптивное кадрирование в интерфейсе."
+  },
+  {
+    "file": "assets/towers-detail.webp",
+    "author": "Dawid Zawiła",
+    "description": "Взгляд вверх из варшавского двора",
+    "source": "https://www.pexels.com/photo/modern-apartment-complex-courtyard-in-warsaw-39923355/",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "modification": "Локальная версия WebP, адаптивное кадрирование в интерфейсе."
+  },
+  {
+    "file": "assets/interior-daylight.webp",
+    "author": "Max Vakhtbovych",
+    "description": "Светлая квартира с кухней-гостиной и деревянным полом",
+    "source": "https://www.pexels.com/photo/minimalist-interior-of-modern-apartment-with-kitchen-and-living-room-6636309/",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "modification": "Локальная версия WebP, адаптивное кадрирование в интерфейсе."
+  },
+  {
+    "file": "assets/interior-alt.webp",
+    "author": "Max Vakhtbovych",
+    "description": "Кухня-гостиная в естественном свете (резервный снимок)",
+    "source": "https://www.pexels.com/photo/illuminated-apartment-with-kitchen-and-living-room-with-cozy-couch-7166561/",
+    "license": "Pexels License",
+    "license_url": "https://www.pexels.com/license/",
+    "modification": "Локальная версия WebP, адаптивное кадрирование в интерфейсе."
+  }
+]
